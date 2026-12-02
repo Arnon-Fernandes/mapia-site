@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 250" role="img" aria-labelledby="title desc">
+<title id="title">Traço &amp; Peça 3D</title><desc id="desc">Marca de modelagem e impressão 3D: linha verde que forma uma peça geométrica.</desc>
+<g transform="translate(12 10)"><path d="M155 37 L227 76 L227 149 Q227 158 218 163 L158 198 L158 122 L100 90 Z" fill="#0B1B3B"/><path d="M17 181 H69 Q82 181 82 168 V103 Q82 91 93 85 L150 52 Q157 48 165 52 L219 81 M85 96 L145 129 Q155 134 155 145 V184 Q155 197 142 197 H108" fill="none" stroke="#00C98C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M92 91 L155 126" fill="none" stroke="#00C98C" stroke-width="12" stroke-linecap="round"/></g>
+<text x="268" y="125" fill="#0B1B3B" font-family="Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-2">Traço &amp; Peça <tspan fill="#00A976">3D</tspan></text>
+<text x="273" y="170" fill="#0B1B3B" font-family="Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="4">MODELAGEM E IMPRESSÃO 3D</text></svg>
